@@ -1,9 +1,9 @@
 // The build supplies the complete asset inventory, including the exact league shell.
-const files={"index.html":"cc9fd02944b77e600d26a0278b21210ed2990d232620d60c44a3c75d64589a32","manifest.webmanifest":"913f29c7f2d477a48a3e1b3491087b0574fa5804cddd4f42285f047bbd98b264","apple-touch-icon.png":"2377928d2fb3e6eccde3d40f0676c2ba393d8214f4c331ac140031c0f2e820c3","icon-192.png":"225d5a0c41b89c93e0a4bf0a1ff63830957a25cdae95b943a6d4c4bb8b34662d","icon-512.png":"c1384020180428825ba2522743520de7bf3112fc7c41d769393327a0aee7b968","icon-maskable-512.png":"77d574f29b2d0b9f7dc0d893b9527ef2e9ea9b10b9bae8c430ae213ba10d1322","favicon.ico":"e3a04d0812d9b6cad3c67d3cfd02a9372f383b81c858fdc208f82df89d69c8ea","favicon.svg":"93b3d6ab0f2aa10ea216689eca70c07b16b991babc94a5951a7773793fd22825"}
+const files={"index.html":"e6946a8fa0dc8c6e8d4035ada76c4c659ffd8566a76bf26bbdd1cbda0113a62b","manifest.webmanifest":"913f29c7f2d477a48a3e1b3491087b0574fa5804cddd4f42285f047bbd98b264","apple-touch-icon.png":"2377928d2fb3e6eccde3d40f0676c2ba393d8214f4c331ac140031c0f2e820c3","icon-192.png":"225d5a0c41b89c93e0a4bf0a1ff63830957a25cdae95b943a6d4c4bb8b34662d","icon-512.png":"c1384020180428825ba2522743520de7bf3112fc7c41d769393327a0aee7b968","icon-maskable-512.png":"77d574f29b2d0b9f7dc0d893b9527ef2e9ea9b10b9bae8c430ae213ba10d1322","favicon.ico":"e3a04d0812d9b6cad3c67d3cfd02a9372f383b81c858fdc208f82df89d69c8ea","favicon.svg":"93b3d6ab0f2aa10ea216689eca70c07b16b991babc94a5951a7773793fd22825"}
 const feed="https://wgflvznbwppfhlwfyqwm.supabase.co/rest/v1/league_scores?id=eq.1&select=as_of,payload"
 const scope=new URL(self.registration.scope)
 const prefix='bfb:shell:'+scope.pathname+':'
-const version=prefix+'82a887effc03a7eb6b68'
+const version=prefix+'8e4ea3670dcaa353eebb'
 const scores='bfb:scores:v1:'+scope.pathname
 const absolute=path=>new URL(path,scope).href
 
